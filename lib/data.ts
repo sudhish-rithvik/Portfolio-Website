@@ -39,7 +39,12 @@ export const PROJECTS: readonly ProjectItem[] = [
     links: [
       { label: "GitHub Profile", href: "https://github.com/sudhish-rithvik?tab=repositories" },
     ],
-    pipeline: ["ESP32 + Sensors", "Raspberry Pi 5", "Edge-AI Anomaly", "LoRa + FastAPI"],
+    images: [
+      "/assets/projects/project_behive.png",
+    ],
+    imageAlts: [
+      "BeHive AI-Powered Honeybee Hive Monitoring dashboard preview",
+    ],
     metric: "IEEE HardwAIre Finalist · Edge-AI thermal anomaly detection",
   },
   {
@@ -59,7 +64,12 @@ export const PROJECTS: readonly ProjectItem[] = [
     links: [
       { label: "GitHub Profile", href: "https://github.com/sudhish-rithvik?tab=repositories" },
     ],
-    pipeline: ["Market News", "Technicals + VWAP", "Sentiment ML", "BUY / WAIT / AVOID"],
+    images: [
+      "/assets/projects/project_alphatime.png",
+    ],
+    imageAlts: [
+      "AlphaTime AI-Powered Stock Market Entry Assistant dashboard preview",
+    ],
     metric: "AI Entry Scoring · VWAP monitoring · BUY/WAIT/AVOID signals",
   },
   {
