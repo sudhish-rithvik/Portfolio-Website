@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="16" fill="#EBEAE6" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="rgba(14,14,14,0.18)" stroke-width="2" />
+  <circle cx="51" cy="14" r="4" fill="#D92323" />
+  <text
+    x="32"
+    y="40"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="22"
+    font-weight="700"
+    fill="#0E0E0E"
+    text-anchor="middle"
+    letter-spacing="-1"
+  ><tspan fill="#72706B">{</tspan>SR<tspan fill="#72706B">}</tspan></text>
+</svg>
