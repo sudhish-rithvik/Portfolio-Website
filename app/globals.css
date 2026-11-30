@@ -2740,7 +2740,7 @@ canvas.glass-image-canvas {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
-  background: #141414;
+  background: #ffffff;
   border: 1px solid var(--border-subtle);
   border-radius: 8px;
   overflow: hidden;
@@ -3081,18 +3081,15 @@ canvas.glass-image-canvas {
 }
 
 .sd-img {
-  /* contain (not cover) so the whole screenshot is visible; the
-     #1F1B18 .cs-visual frame provides clean letterboxing. */
-  object-fit: contain;
+  object-fit: cover;
 }
 
-/* Vignette overlay - faint now that the caption moved out from over the
-   image; just enough to seat the image in the frame. */
+/* Vignette overlay - disabled on light studio frames so white backgrounds
+   blend cleanly without dark bottom shading. */
 .sd-img-vignette {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(to bottom, transparent 75%, rgba(13, 11, 9, 0.28) 100%);
+  background: transparent;
   pointer-events: none;
   z-index: 1;
 }
